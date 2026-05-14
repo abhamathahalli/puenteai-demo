@@ -31,16 +31,35 @@ st.set_page_config(page_title="PuenteAI", page_icon="🌉", layout="wide")
 # ──────────────────────────────────────────────────────────────────
 st.markdown("""
 <style>
-.main{background:#f7f8fa}
-.stTabs [data-baseweb="tab-list"]{gap:4px}
-.stTabs [data-baseweb="tab"]{background:#fff;border-radius:8px 8px 0 0;padding:7px 16px;font-weight:600;font-size:12px;}
-.stTabs [aria-selected="true"]{background:linear-gradient(135deg,#e8613a,#f5a623)!important;color:white!important;}
-.card{background:white;border-radius:12px;padding:16px 20px;margin:7px 0;box-shadow:0 2px 12px rgba(0,0,0,.07);border-left:4px solid #e8613a;}
-.card.g{border-left-color:#27ae60}.card.b{border-left-color:#3a7bd5}.card.r{border-left-color:#c0392b}.card.p{border-left-color:#8e44ad}.card.a{border-left-color:#f5a623}
-.step{background:white;border-radius:10px;padding:12px 16px;margin:7px 0;border-left:4px solid #3a7bd5;box-shadow:0 1px 8px rgba(0,0,0,.06)}
-.badge{display:inline-block;border-radius:6px;padding:2px 8px;font-size:11px;font-weight:700;margin-left:4px}.badge-g{background:#e8f8ef;color:#27ae60}.badge-r{background:#fde8e8;color:#c0392b}.badge-b{background:#e8f0fe;color:#3a7bd5}.badge-o{background:#fff3df;color:#e67e22}
-.syn{background:#eee;border-radius:5px;padding:2px 8px;font-size:10px;color:#777}
-.small{font-size:12px;color:#666}.metricbox{background:white;border-radius:12px;padding:16px;box-shadow:0 1px 8px rgba(0,0,0,.06)}
+html, body, [class*="css"] {
+    background-color: #ffffff !important;
+    color: #111827 !important;
+}
+
+.stApp {
+    background-color: #ffffff !important;
+    color: #111827 !important;
+}
+
+div[data-testid="stMarkdownContainer"],
+div[data-testid="stMarkdownContainer"] p,
+div[data-testid="stMarkdownContainer"] li,
+div[data-testid="stMarkdownContainer"] span {
+    color: #111827 !important;
+}
+
+div[data-testid="stAlert"] {
+    color: #111827 !important;
+}
+
+[data-testid="stMetricValue"],
+[data-testid="stMetricLabel"] {
+    color: #111827 !important;
+}
+
+.card, .block-container, .element-container {
+    color: #111827 !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
